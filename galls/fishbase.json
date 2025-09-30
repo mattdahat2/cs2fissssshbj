@@ -1,0 +1,179 @@
+{
+  "Categories": [
+    {
+      "Rarity": "Common",
+      "FishList": [
+        {
+          "Name": "Atlantic Cod, Cod almighty that's a big one",
+          "Price": 5.17,
+          "Weight": {"Min": 2.5, "Max": 12.0}
+        },
+        {
+          "Name": "Rainbow Trout, Trout of this world catch",
+          "Price": 4.07,
+          "Weight": {"Min": 0.5, "Max": 2.0}
+        },
+        {
+          "Name": "Bluegill, This one's a real gill-ty pleasure",
+          "Price": 4.34,
+          "Weight": {"Min": 0.1, "Max": 0.5}
+        },
+        {
+          "Name": "Yellow Perch, Perch-ance to dream of a bigger catch",
+          "Price": 19.84,
+          "Weight": {"Min": 0.3, "Max": 1.0}
+        },
+        {
+          "Name": "Sardine, Sardine-ly the smallest catch today",
+          "Price": 2.13,
+          "Weight": {"Min": 0.05, "Max": 0.2}
+        },
+        {
+          "Name": "Tilapia, Tilapia the day I catch something bigger",
+          "Price": 5.26,
+          "Weight": {"Min": 0.2, "Max": 1.0}
+        },
+        {
+          "Name": "Catfish, Purr-fect catch for a feline-tastic day",
+          "Price": 8.64,
+          "Weight": {"Min": 1.0, "Max": 5.0}
+        },
+        {
+          "Name": "Crappie, Don't crappie-tulate me for this one",
+          "Price": 3.88,
+          "Weight": {"Min": 0.3, "Max": 1.5}
+        },
+        {
+          "Name": "Carp, Carpe diem - seize the fish",
+          "Price": 1.13,
+          "Weight": {"Min": 1.0, "Max": 10.0}
+        },
+        {
+          "Name": "Flounder, I was floundering but still caught this",
+          "Price": 6.1,
+          "Weight": {"Min": 0.5, "Max": 2.0}
+        }
+      ]
+    },
+    {
+      "Rarity": "Uncommon",
+      "FishList": [
+        {
+          "Name": "Red Snapper, Snappy catch - this one's a keeper",
+          "Price": 12.4,
+          "Weight": {"Min": 1.0, "Max": 5.0}
+        },
+        {
+          "Name": "Striped Bass, This bass is strapped and ready to rock",
+          "Price": 10.9,
+          "Weight": {"Min": 2.0, "Max": 8.0}
+        },
+        {
+          "Name": "Barracuda, Cuda believe how sharp this fish is",
+          "Price": 3.37,
+          "Weight": {"Min": 4.0, "Max": 12.0}
+        },
+        {
+          "Name": "Pike, Pike-nicking this one from the depths",
+          "Price": 9.6,
+          "Weight": {"Min": 2.0, "Max": 10.0}
+        },
+        {
+          "Name": "Walleye, Eye'm walleye excited about this catch",
+          "Price": 8.8,
+          "Weight": {"Min": 1.0, "Max": 5.0}
+        }
+      ]
+    },
+    {
+      "Rarity": "Rare",
+      "FishList": [
+        {
+          "Name": "Swordfish, Listen to this fish, It's got a point man",
+          "Price": 11.83,
+          "Weight": {"Min": 40.0, "Max": 150.0}
+        },
+        {
+          "Name": "Yellowfin Tuna, What do you call half a tuna? A One-a",
+          "Price": 2.3,
+          "Weight": {"Min": 30.0, "Max": 120.0}
+        },
+        {
+          "Name": "Salmon Salmon Salmon Salmon Salmon Salmon!!!!!!!!!!!!!!!!!!!",
+          "Price": 4.59,
+          "Weight": {"Min": 2.0, "Max": 10.0}
+        },
+        {
+          "Name": "Tuna, Can you tuna fish?",
+          "Price": 1.94,
+          "Weight": {"Min": 5.0, "Max": 30.0}
+        }
+      ]
+    },
+    {
+      "Rarity": "Very Rare",
+      "FishList": [
+        {
+          "Name": "Atlantic Bluefin Tuna, Sounds like a huge Oper-TUNA-ty!",
+          "Price": 34.14,
+          "Weight": {"Min": 150.0, "Max": 500.0}
+        },
+        {
+          "Name": "Goliath Grouper, Grouper? I barely know her",
+          "Price": 2.9,
+          "Weight": {"Min": 80.0, "Max": 300.0}
+        },
+        {
+          "Name": "Tarpon, Tarpon my heartstrings with this catch",
+          "Price": 4.4,
+          "Weight": {"Min": 50.0, "Max": 180.0}
+        }
+      ]
+    },
+    {
+      "Rarity": "Epic",
+      "FishList": [
+        {
+          "Name": "King Salmon, All hail the king of salmon",
+          "Price": 350,
+          "Weight": {"Min": 20.0, "Max": 80.0}
+        },
+        {
+          "Name": "Mako Shark, Make-o no mistake, this is huge",
+          "Price": 480.5,
+          "Weight": {"Min": 100.0, "Max": 300.0}
+        },
+        {
+          "Name": "Giant Bass, Bass-ically the biggest fish you'll ever see",
+          "Price": 200.8,
+          "Weight": {"Min": 20.0, "Max": 100.0}
+        }
+      ]
+    },
+    {
+      "Rarity": "Legendary",
+      "FishList": [
+        {
+          "Name": "Great White Shark, Jaws-dropping size",
+          "Price": 10000,
+          "Weight": {"Min": 500.0, "Max": 3000.0}
+        },
+        {
+          "Name": "Megalodon, Mega-lot-of-fish right here",
+          "Price": 50000,
+          "Weight": {"Min": 1000.0, "Max": 6000.0}
+        },
+        {
+          "Name": "Kraken, Release the Kraken",
+          "Price": 500000,
+          "Weight": {"Min": 10000.0, "Max": 50000.0}
+        },
+        {
+          "Name": "Poseidon's Tridentfish, how the fuck did you catch this?",
+          "Price": 1000000,
+          "Weight": {"Min": 20000.0, "Max": 100000.0}
+        }
+      ]
+    }
+  ]
+}
